@@ -1422,6 +1422,7 @@
     "summary": "summary_NgozOX",
     "details": "details_NgozOX",
     "globalDetails": "globalDetails_NgozOX",
+    "globalStats": "globalStats_NgozOX",
     "heading": "heading_NgozOX",
     "display": "display_NgozOX",
     "stats": "stats_NgozOX",
@@ -11527,9 +11528,7 @@
     "option": "option_xvJRtY",
     "frame": "frame_xvJRtY",
     "card": "card_xvJRtY",
-    "checked": "checked_xvJRtY",
-    "forward": "forward_xvJRtY",
-    "forwardText": "forwardText_xvJRtY"
+    "checked": "checked_xvJRtY"
   },
   "456439": {
     "selectorText": "selectorText_xCDvT_",
@@ -14287,6 +14286,10 @@
     "contentContainer": "contentContainer_YRgiYF",
     "decorationsContainer": "decorationsContainer_YRgiYF",
     "usernameContainer": "usernameContainer_YRgiYF"
+  },
+  "557716": {
+    "forward": "forward_lAjMnK",
+    "forwardText": "forwardText_lAjMnK"
   },
   "558164": {
     "fields": "fields_Lo1PZ7"
