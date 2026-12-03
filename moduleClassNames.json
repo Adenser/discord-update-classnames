@@ -589,6 +589,13 @@
   "24686": {
     "icon": "icon_da8HAn"
   },
+  "25101": {
+    "container": "container_9-OcBK",
+    "card": "card_9-OcBK",
+    "content": "content_9-OcBK",
+    "emojiContainer": "emojiContainer_9-OcBK",
+    "statusText": "statusText_9-OcBK"
+  },
   "25409": {
     "container": "container__ThwoA",
     "partnerSection": "partnerSection__ThwoA",
@@ -768,9 +775,6 @@
     "actionBar": "actionBar_JyxBSo",
     "miniPopover": "miniPopover_JyxBSo"
   },
-  "34387": {
-    "wrapper": "wrapper_rvDv0o"
-  },
   "34665": {
     "previewCard": "previewCard_KE3oYJ",
     "previewBackground": "previewBackground_KE3oYJ",
@@ -843,6 +847,10 @@
     "layer": "layer_VVADeK",
     "emptyError": "emptyError_VVADeK",
     "disabledPointerEvents": "disabledPointerEvents_VVADeK"
+  },
+  "38134": {
+    "banner": "banner_RbQ22m",
+    "text": "text_RbQ22m"
   },
   "38568": {
     "loader": "loader_kUYcrz"
@@ -2276,6 +2284,12 @@
   "98950": {
     "subtext": "subtext_yc3axZ"
   },
+  "99235": {
+    "scroller": "scroller_55km3z",
+    "content": "content_55km3z",
+    "fade": "fade_55km3z",
+    "fadeShown": "fadeShown_55km3z"
+  },
   "99892": {
     "onboardingContainer": "onboardingContainer_r_cyVx",
     "upsellOnTop": "upsellOnTop_r_cyVx",
@@ -2699,9 +2713,6 @@
     "inviterUserContainer": "inviterUserContainer_wTuOih",
     "clickable": "clickable_wTuOih",
     "footerAlignment": "footerAlignment_wTuOih"
-  },
-  "114126": {
-    "heroImage": "heroImage_fVJLki"
   },
   "114339": {
     "card": "card_zwAwyT",
@@ -4132,6 +4143,7 @@
     "developerShelfControlsContainer": "developerShelfControlsContainer_OfZRPz",
     "developerShelfControlsLabel": "developerShelfControlsLabel_OfZRPz",
     "searchBarContainer": "searchBarContainer_OfZRPz",
+    "searchBar": "searchBar_OfZRPz",
     "scrollableContent": "scrollableContent_OfZRPz",
     "sectionContentContainer": "sectionContentContainer_OfZRPz",
     "sectionTwoColumnContentContainer": "sectionTwoColumnContentContainer_OfZRPz sectionContentContainer_OfZRPz",
@@ -5545,10 +5557,10 @@
     "drawerSizingWrapper": "drawerSizingWrapper_dyDYQj",
     "contentWrapper": "contentWrapper_dyDYQj",
     "positionContainerOnlyEmoji": "positionContainerOnlyEmoji_dyDYQj",
-    "contentWrapperEmojiPacks": "contentWrapperEmojiPacks_dyDYQj",
+    "nav": "nav_dyDYQj",
+    "contentWrapperSearching": "contentWrapperSearching_dyDYQj",
     "resizeHandleTarget": "resizeHandleTarget_dyDYQj",
     "resizeHandle": "resizeHandle_dyDYQj",
-    "nav": "nav_dyDYQj",
     "navList": "navList_dyDYQj",
     "navActions": "navActions_dyDYQj",
     "tab": "tab_dyDYQj",
@@ -5725,19 +5737,24 @@
   },
   "229171": {
     "details": "details_g-OkTl",
-    "header": "header_g-OkTl",
+    "field": "field_g-OkTl",
+    "intro": "intro_g-OkTl",
+    "iconPicker": "iconPicker_g-OkTl",
     "iconButton": "iconButton_g-OkTl",
     "uploadTile": "uploadTile_g-OkTl",
     "iconImage": "iconImage_g-OkTl",
+    "readOnlyIcon": "readOnlyIcon_g-OkTl",
     "iconOverlay": "iconOverlay_g-OkTl",
     "fileInput": "fileInput_g-OkTl",
-    "field": "field_g-OkTl",
-    "includes": "includes_g-OkTl",
-    "contentRow": "contentRow_g-OkTl",
-    "contentIcon": "contentIcon_g-OkTl",
-    "contentTrailing": "contentTrailing_g-OkTl",
-    "privateCheckbox": "privateCheckbox_g-OkTl",
-    "readOnlyIdentity": "readOnlyIdentity_g-OkTl"
+    "section": "section_g-OkTl",
+    "rows": "rows_g-OkTl",
+    "row": "row_g-OkTl",
+    "rowIcon": "rowIcon_g-OkTl",
+    "rowLabel": "rowLabel_g-OkTl",
+    "rowDetail": "rowDetail_g-OkTl",
+    "rowBadge": "rowBadge_g-OkTl",
+    "rowKind": "rowKind_g-OkTl",
+    "settings": "settings_g-OkTl"
   },
   "229700": {
     "header": "header_NytGoW",
@@ -5954,7 +5971,6 @@
     "title": "title_IM8diO",
     "withBadge": "withBadge_IM8diO",
     "body": "body_IM8diO",
-    "premiumGroupUpsellWrapper": "premiumGroupUpsellWrapper_IM8diO",
     "footer": "footer_IM8diO",
     "buttonContainer": "buttonContainer_IM8diO"
   },
@@ -5985,32 +6001,6 @@
     "restoreIcon": "restoreIcon_tvrI4g",
     "applicationName": "applicationName_tvrI4g",
     "applicationSubText": "applicationSubText_tvrI4g"
-  },
-  "239027": {
-    "popover": "popover_tYiMSv popover_81IzEA",
-    "popoverGradientWrapper": "popoverGradientWrapper_tYiMSv popoverGradientWrapper_81IzEA",
-    "popoverContentWithGradient": "popoverContentWithGradient_tYiMSv popoverContentWithGradient_81IzEA",
-    "closeButton": "closeButton_tYiMSv closeButton_81IzEA",
-    "header": "header_tYiMSv header_81IzEA",
-    "headerWithBadge": "headerWithBadge_tYiMSv headerWithBadge_81IzEA header_81IzEA",
-    "badgeContainer": "badgeContainer_tYiMSv badgeContainer_81IzEA",
-    "content": "content_tYiMSv content_81IzEA",
-    "footer": "footer_tYiMSv footer_81IzEA",
-    "footerText": "footerText_tYiMSv footerText_81IzEA",
-    "footerLink": "footerLink_tYiMSv footerLink_81IzEA",
-    "actionBar": "actionBar_tYiMSv actionBar_81IzEA",
-    "actions": "actions_tYiMSv actions_81IzEA",
-    "multistepIndicator": "multistepIndicator_tYiMSv multistepIndicator_81IzEA",
-    "multistepActionLayout": "multistepActionLayout_tYiMSv multistepActionLayout_81IzEA",
-    "caretIcon": "caretIcon_tYiMSv caretIcon_81IzEA",
-    "graphic": "graphic_tYiMSv graphic_81IzEA",
-    "graphic--sm": "graphic--sm_tYiMSv graphic--sm_81IzEA",
-    "graphic--md": "graphic--md_tYiMSv graphic--md_81IzEA",
-    "graphic--lg": "graphic--lg_tYiMSv graphic--lg_81IzEA",
-    "graphic--video": "graphic--video_tYiMSv graphic--video_81IzEA",
-    "titleRefresh": "titleRefresh_tYiMSv title_81IzEA",
-    "headerBody": "headerBody_tYiMSv headerBody_81IzEA",
-    "caretHoverable": "caretHoverable_tYiMSv"
   },
   "240103": {
     "tags": "tags_nLtnFF",
@@ -7531,14 +7521,6 @@
     "defaultValue": "defaultValue_p3RiOL",
     "hasMarks": "hasMarks_p3RiOL"
   },
-  "303810": {
-    "section": "section_vPbCVH",
-    "heading": "heading_vPbCVH",
-    "appChannels": "appChannels_vPbCVH",
-    "channelRow": "channelRow_vPbCVH",
-    "removeButton": "removeButton_vPbCVH",
-    "addRow": "addRow_vPbCVH"
-  },
   "304133": {
     "container": "container_dPPWEK",
     "links": "links_dPPWEK",
@@ -8341,15 +8323,6 @@
     "candidatesTableContainer": "candidatesTableContainer_GrsQ2t",
     "info": "info_GrsQ2t"
   },
-  "334364": {
-    "container": "container_kQORUk",
-    "chipletContainer": "chipletContainer_kQORUk",
-    "chipletParent": "chipletParent_kQORUk",
-    "usernameContainer": "usernameContainer_kQORUk",
-    "isOverlayContainer": "isOverlayContainer_kQORUk",
-    "noPadding": "noPadding_kQORUk",
-    "isOverlayTag": "isOverlayTag_kQORUk"
-  },
   "335032": {
     "container": "container_5yxxZ_"
   },
@@ -8635,6 +8608,13 @@
     "fade": "fade_oKjO_f fullCover_oKjO_f",
     "content": "content_oKjO_f",
     "heading": "heading_oKjO_f"
+  },
+  "343592": {
+    "wrapper": "wrapper_oXfFoy chrome_6w6tje",
+    "header": "header_oXfFoy",
+    "content": "content_oXfFoy",
+    "searchBar": "searchBar_oXfFoy",
+    "results": "results_oXfFoy"
   },
   "343954": {
     "upsell": "upsell_y4794P"
@@ -8961,6 +8941,22 @@
     "fontCode": "fontCode_1a6Bd3",
     "inlineTimestamp": "inlineTimestamp_1a6Bd3"
   },
+  "358726": {
+    "frontPage": "frontPage_pqm5Ls",
+    "frontPageWithCategories": "frontPageWithCategories_pqm5Ls",
+    "list": "list_pqm5Ls",
+    "header": "header_pqm5Ls",
+    "categoryContent": "categoryContent_pqm5Ls",
+    "categoryHeading": "categoryHeading_pqm5Ls",
+    "categoryBar": "categoryBar_pqm5Ls",
+    "categoryStrip": "categoryStrip_pqm5Ls",
+    "categoryScroller": "categoryScroller_pqm5Ls",
+    "categoryStripHasMoreAfter": "categoryStripHasMoreAfter_pqm5Ls",
+    "categoryStripHasMoreBefore": "categoryStripHasMoreBefore_pqm5Ls",
+    "categoryTile": "categoryTile_pqm5Ls",
+    "categoryLabel": "categoryLabel_pqm5Ls",
+    "categoryTileSelected": "categoryTileSelected_pqm5Ls"
+  },
   "358983": {
     "container": "container_0PLWhS",
     "icon": "icon_0PLWhS",
@@ -9254,12 +9250,6 @@
     "loadingContainer": "loadingContainer_xcDWbx",
     "isLoading": "isLoading_xcDWbx"
   },
-  "370277": {
-    "tooltipWordmark": "tooltipWordmark_2lKmUN",
-    "orbBadgeAsset": "orbBadgeAsset_2lKmUN",
-    "orbHeaderWithSpacing": "orbHeaderWithSpacing_2lKmUN",
-    "orbSubtext": "orbSubtext_2lKmUN body-xs/normal_RAOoio"
-  },
   "370658": {
     "links": "links_-PxvD_",
     "bullet": "bullet_-PxvD_",
@@ -9376,9 +9366,6 @@
     "header": "header_vVEhpw",
     "headerCopy": "headerCopy_vVEhpw",
     "titleOrbIcon": "titleOrbIcon_vVEhpw"
-  },
-  "376626": {
-    "section": "section_zae0GE"
   },
   "377626": {
     "connector": "connector_M6YrsX",
@@ -9960,12 +9947,6 @@
     "balanceCounterMarginLeftAlign": "balanceCounterMarginLeftAlign_yIKdvW",
     "balanceCounterTextLeftAlign": "balanceCounterTextLeftAlign_yIKdvW"
   },
-  "398978": {
-    "row": "row_tMMtah",
-    "label": "label_tMMtah",
-    "info": "info_tMMtah",
-    "trigger": "trigger_tMMtah"
-  },
   "399482": {
     "container": "container_MtE6ff",
     "containerActive": "containerActive_MtE6ff",
@@ -10373,7 +10354,8 @@
     "characterCount": "characterCount_A7cPID",
     "premiumFlair": "premiumFlair_A7cPID",
     "flairContainer": "flairContainer_A7cPID",
-    "upsell": "upsell_A7cPID"
+    "upsell": "upsell_A7cPID",
+    "brandRefresh": "brandRefresh_A7cPID"
   },
   "412645": {
     "outerContainer": "outerContainer_Hv1EkO",
@@ -13021,7 +13003,8 @@
     "displayClientThemesHeading": "displayClientThemesHeading_A7cGXu",
     "displayPremiumIcon": "displayPremiumIcon_A7cGXu",
     "colorThemesBackground": "colorThemesBackground_A7cGXu",
-    "trialColorThemesBackground": "trialColorThemesBackground_A7cGXu"
+    "trialColorThemesBackground": "trialColorThemesBackground_A7cGXu",
+    "lightTrialColorThemesBackground": "lightTrialColorThemesBackground_A7cGXu trialColorThemesBackground_A7cGXu"
   },
   "510163": {
     "source": "source_U7nd7E",
@@ -13605,6 +13588,10 @@
     "card": "card_hoUSYf",
     "labels": "labels_hoUSYf"
   },
+  "532076": {
+    "list": "list_SIHoDm",
+    "row": "row_SIHoDm"
+  },
   "532120": {
     "table": "table_wQNMVz",
     "bulkBanLoadingCell": "bulkBanLoadingCell_wQNMVz",
@@ -13998,25 +13985,6 @@
     "headerTextContainer": "headerTextContainer_2lDrYu",
     "divider": "divider_2lDrYu",
     "achievementGrid": "achievementGrid_2lDrYu"
-  },
-  "545760": {
-    "headerContainer": "headerContainer_8ZcKCk",
-    "channelHeader": "channelHeader_8ZcKCk",
-    "collapsed": "collapsed_8ZcKCk",
-    "icon": "icon_8ZcKCk",
-    "iconClickable": "iconClickable_8ZcKCk",
-    "chevron": "chevron_8ZcKCk",
-    "channelNameSection": "channelNameSection_8ZcKCk",
-    "channelNameHeading": "channelNameHeading_8ZcKCk",
-    "channelNameClickable": "channelNameClickable_8ZcKCk",
-    "channelNameSpan": "channelNameSpan_8ZcKCk",
-    "guildName": "guildName_8ZcKCk",
-    "badge": "badge_8ZcKCk",
-    "channelTypeIcon": "channelTypeIcon_8ZcKCk",
-    "buttonGroup": "buttonGroup_8ZcKCk",
-    "status": "status_8ZcKCk",
-    "errorIcon": "errorIcon_8ZcKCk",
-    "noCollapseButton": "noCollapseButton_8ZcKCk"
   },
   "546184": {
     "layout": "layout_xKsXVs",
@@ -14425,7 +14393,9 @@
     "autoUpdatesSwitch": "autoUpdatesSwitch_1a2dfO",
     "source": "source_1a2dfO",
     "sourceName": "sourceName_1a2dfO",
-    "sourceIcon": "sourceIcon_1a2dfO"
+    "sourceIcon": "sourceIcon_1a2dfO",
+    "forward": "forward_1a2dfO",
+    "back": "back_1a2dfO"
   },
   "561802": {
     "dotIn": "dotIn_oJuRbG",
@@ -14888,6 +14858,27 @@
     "modalContainer": "modalContainer_W3DJOq",
     "modalBody": "modalBody_W3DJOq",
     "modalHeader": "modalHeader_W3DJOq"
+  },
+  "581184": {
+    "root": "root_QkVRhi",
+    "rootWithInspector": "rootWithInspector_QkVRhi",
+    "noResults": "noResults_QkVRhi",
+    "scroller": "scroller_QkVRhi",
+    "content": "content_QkVRhi",
+    "section": "section_QkVRhi",
+    "header": "header_QkVRhi",
+    "emojiGrid": "emojiGrid_QkVRhi",
+    "emojiItem": "emojiItem_QkVRhi",
+    "emojiImage": "emojiImage_QkVRhi",
+    "stickerGrid": "stickerGrid_QkVRhi",
+    "stickerItem": "stickerItem_QkVRhi",
+    "itemInspected": "itemInspected_QkVRhi",
+    "gifGrid": "gifGrid_QkVRhi",
+    "gifTile": "gifTile_QkVRhi",
+    "nitroBleed": "nitroBleed_QkVRhi",
+    "nitroSubsectionContent": "nitroSubsectionContent_QkVRhi",
+    "nitroHeader": "nitroHeader_QkVRhi",
+    "inspector": "inspector_QkVRhi"
   },
   "581244": {
     "container": "container_dolXFt",
@@ -16449,6 +16440,10 @@
     "animator": "animator__CbH-G",
     "item": "item__CbH-G"
   },
+  "632941": {
+    "tileSkeleton": "tileSkeleton_6FoSux",
+    "previewItem": "previewItem_6FoSux"
+  },
   "633099": {
     "band": "band_zRFFR0",
     "bandCompact": "bandCompact_zRFFR0",
@@ -16589,11 +16584,6 @@
     "textStroke": "textStroke_sHD20e",
     "textFill": "textFill_sHD20e"
   },
-  "638010": {
-    "container": "container_fCvIuH",
-    "iconContainer": "iconContainer_fCvIuH",
-    "subtitle": "subtitle_fCvIuH"
-  },
   "638120": {
     "translate": "translate_98D4cN",
     "animatorTop": "animatorTop_98D4cN",
@@ -16724,6 +16714,20 @@
     "selectItemRow": "selectItemRow_oj89HP",
     "title": "title_oj89HP"
   },
+  "641786": {
+    "container": "container_5RxyqA",
+    "titleContainer": "titleContainer_5RxyqA",
+    "title": "title_5RxyqA",
+    "messagesContainer": "messagesContainer_5RxyqA",
+    "eventContainer": "eventContainer_5RxyqA",
+    "eventTimeAndUser": "eventTimeAndUser_5RxyqA",
+    "eventTitle": "eventTitle_5RxyqA",
+    "eventDescription": "eventDescription_5RxyqA",
+    "eventDivider": "eventDivider_5RxyqA",
+    "eventInfoContainer": "eventInfoContainer_5RxyqA",
+    "eventLocationRow": "eventLocationRow_5RxyqA",
+    "eventLocationText": "eventLocationText_5RxyqA"
+  },
   "642105": {
     "doubleInput": "doubleInput_GpenTv"
   },
@@ -16767,7 +16771,8 @@
     "darkOverlay": "darkOverlay_lUEm2A",
     "lightOverlay": "lightOverlay_lUEm2A",
     "borderOverlay": "borderOverlay_lUEm2A",
-    "disabled": "disabled_lUEm2A"
+    "disabled": "disabled_lUEm2A",
+    "neutralBorder": "neutralBorder_lUEm2A"
   },
   "643904": {
     "outerWrapper": "outerWrapper_3dKq9h",
@@ -18272,7 +18277,6 @@
   "705609": {
     "bar": "bar_KUyZhJ",
     "actions": "actions_KUyZhJ",
-    "open": "open_KUyZhJ",
     "pill": "pill_KUyZhJ"
   },
   "705843": {
@@ -19155,6 +19159,9 @@
   "740281": {
     "logo": "logo_W1eFn-"
   },
+  "740416": {
+    "wrapper": "wrapper_rvDv0o"
+  },
   "740523": {
     "purchasePlaceholder": "purchasePlaceholder_W0dbC4",
     "avatarDecorationPreview": "avatarDecorationPreview_W0dbC4",
@@ -19302,10 +19309,6 @@
     "browserOpera": "browserOpera_iWNou2",
     "browserFirefox": "browserFirefox_iWNou2",
     "browserChrome": "browserChrome_iWNou2"
-  },
-  "747278": {
-    "tooltipDescription": "tooltipDescription_sj14Wo",
-    "tooltipWordmark": "tooltipWordmark_sj14Wo"
   },
   "747381": {
     "cards": "cards_HizbhQ",
@@ -19801,6 +19804,7 @@
   },
   "768775": {
     "container": "container_1qoVzk",
+    "lockedContainer": "lockedContainer_1qoVzk container_1qoVzk",
     "banner": "banner_1qoVzk max-width_1qoVzk",
     "featureCards": "featureCards_1qoVzk max-width_1qoVzk"
   },
@@ -20297,15 +20301,6 @@
   "786800": {
     "container": "container_SLyO8C"
   },
-  "787032": {
-    "header": "header_dJk4eQ",
-    "closeButton": "closeButton_dJk4eQ",
-    "body": "body_dJk4eQ",
-    "footer": "footer_dJk4eQ",
-    "destination": "destination_dJk4eQ",
-    "destinationIcon": "destinationIcon_dJk4eQ",
-    "destinationText": "destinationText_dJk4eQ"
-  },
   "787165": {
     "emptyStateText": "emptyStateText_Wsl0sI",
     "emptyState": "emptyState_Wsl0sI"
@@ -20599,7 +20594,6 @@
     "expired": "expired_ualTdV",
     "pill": "pill_ualTdV",
     "description": "description_ualTdV",
-    "premiumGroupLink": "premiumGroupLink_ualTdV",
     "descriptionNote": "descriptionNote_ualTdV",
     "ctaPlaceholder": "ctaPlaceholder_ualTdV",
     "ctaButtonWrapper": "ctaButtonWrapper_ualTdV",
@@ -21030,10 +21024,6 @@
   "814316": {
     "scroller": "scroller_wmABvb",
     "wrapper": "wrapper_wmABvb"
-  },
-  "814646": {
-    "tooltipContainer": "tooltipContainer_iRdycz",
-    "tooltipWordmarkContainer": "tooltipWordmarkContainer_iRdycz"
   },
   "814750": {
     "itemLocked": "itemLocked_1AAMiH",
@@ -21914,6 +21904,10 @@
     "fireBottomWrapper": "fireBottomWrapper_CFqbuk fireWrapper_CFqbuk",
     "fire": "fire_CFqbuk image_CFqbuk"
   },
+  "852047": {
+    "container": "container_nZXZQa",
+    "fullWidth": "fullWidth_nZXZQa"
+  },
   "853270": {
     "addGamePopout": "addGamePopout_HLMBUf",
     "actions": "actions_HLMBUf"
@@ -22666,13 +22660,13 @@
     "emojiPickerHasTabWrapper": "emojiPickerHasTabWrapper_vhuLMo",
     "emojiPicker": "emojiPicker_vhuLMo",
     "bodyWrapper": "bodyWrapper_vhuLMo",
-    "emojiPickerViewingPacks": "emojiPickerViewingPacks_vhuLMo",
     "header": "header_vhuLMo",
     "headerRow": "headerRow_vhuLMo",
     "wrapperWithHeaderLead": "wrapperWithHeaderLead_vhuLMo",
     "headerLead": "headerLead_vhuLMo",
     "inspector": "inspector_vhuLMo",
     "emojiPickerListWrapper": "emojiPickerListWrapper_vhuLMo",
+    "emojiPacksOverlay": "emojiPacksOverlay_vhuLMo",
     "categoryList": "categoryList_vhuLMo",
     "isBurstReactionPicker": "isBurstReactionPicker_vhuLMo"
   },
@@ -22696,6 +22690,9 @@
     "art": "art_MdxyIO",
     "errorBody": "errorBody_MdxyIO",
     "errorArt": "errorArt_MdxyIO"
+  },
+  "878647": {
+    "trialDivider": "trialDivider_GQxISZ"
   },
   "878815": {
     "countDown": "countDown_-jNBYH",
@@ -22964,6 +22961,13 @@
     "bountyPromotedBadgeWrapper": "bountyPromotedBadgeWrapper_BSEPzZ",
     "bountyPromotedBadge": "bountyPromotedBadge_BSEPzZ",
     "bountyMenuTarget": "bountyMenuTarget_BSEPzZ"
+  },
+  "886072": {
+    "container": "container_2D_9Ek",
+    "card": "card_2D_9Ek",
+    "gameIcon": "gameIcon_2D_9Ek",
+    "gameInfo": "gameInfo_2D_9Ek",
+    "badge": "badge_2D_9Ek"
   },
   "886720": {
     "root": "root_5g37Xg"
@@ -23831,6 +23835,7 @@
   },
   "926304": {
     "card": "card_fGm_vh",
+    "twoQuestCard": "twoQuestCard_fGm_vh",
     "rewardPanel": "rewardPanel_fGm_vh",
     "rewardBadge": "rewardBadge_fGm_vh",
     "rewardDetails": "rewardDetails_fGm_vh",
@@ -25054,9 +25059,7 @@
     "streamPreviewWrapper": "streamPreviewWrapper_f4FLXc",
     "streamPreview": "streamPreview_f4FLXc",
     "streamPreviewHover": "streamPreviewHover_f4FLXc",
-    "streamPreviewLiveIndicator": "streamPreviewLiveIndicator_f4FLXc",
     "popoutHeader": "popoutHeader_f4FLXc",
-    "crossGuildHeader": "crossGuildHeader_f4FLXc",
     "guildIcon": "guildIcon_f4FLXc",
     "guildDetails": "guildDetails_f4FLXc",
     "voiceIcon": "voiceIcon_f4FLXc",
@@ -25064,7 +25067,8 @@
     "crossGuildChannelName": "crossGuildChannelName_f4FLXc",
     "channelNameText": "channelNameText_f4FLXc",
     "popoutContent": "popoutContent_f4FLXc",
-    "avatarOverflow": "avatarOverflow_f4FLXc"
+    "avatarOverflow": "avatarOverflow_f4FLXc",
+    "activitySection": "activitySection_f4FLXc"
   },
   "971824": {
     "awaitingSurface": "awaitingSurface_3HZf4Z"
@@ -25332,6 +25336,13 @@
     "image": "image_wRhEA_",
     "body": "body_wRhEA_",
     "root": "root_wRhEA_"
+  },
+  "981161": {
+    "row": "row_ksdmEE",
+    "label": "label_ksdmEE",
+    "info": "info_ksdmEE",
+    "trigger": "trigger_ksdmEE",
+    "chevron": "chevron_ksdmEE"
   },
   "981879": {
     "agentReaction": "agentReaction_46HVeQ"
