@@ -3145,6 +3145,9 @@
   "134035": {
     "container": "container_bBrC4b"
   },
+  "134190": {
+    "empty": "empty_SYTuQZ"
+  },
   "134986": {
     "premiumLabel": "premiumLabel_2BIbU8",
     "selected": "selected_2BIbU8",
@@ -3811,6 +3814,14 @@
   "159711": {
     "body": "body_ECmwdt",
     "actions": "actions_ECmwdt"
+  },
+  "159887": {
+    "takeover": "takeover_q9EqIO",
+    "header": "header_q9EqIO header_oXfFoy",
+    "title": "title_q9EqIO",
+    "panel": "panel_q9EqIO content_oXfFoy",
+    "scroller": "scroller_q9EqIO",
+    "list": "list_q9EqIO"
   },
   "159986": {
     "step": "step_5aECY_",
@@ -6735,6 +6746,10 @@
   "268409": {
     "turnBrowsers": "turnBrowsers_VUJcpn"
   },
+  "268463": {
+    "layer": "layer_1ebh82",
+    "emoji": "emoji_1ebh82"
+  },
   "268547": {
     "container": "container_YaYM9o",
     "status": "status_YaYM9o",
@@ -7731,6 +7746,9 @@
   "310774": {
     "emojiListRow": "emojiListRow_mq6_DG",
     "newlyAddedHighlightContainer": "newlyAddedHighlightContainer_mq6_DG",
+    "emojiCellShifting": "emojiCellShifting_mq6_DG",
+    "emojiCellWrapping": "emojiCellWrapping_mq6_DG",
+    "emojiCellWrappingBack": "emojiCellWrappingBack_mq6_DG",
     "topEmojiSectionContainer": "topEmojiSectionContainer_mq6_DG",
     "topEmojiContainer": "topEmojiContainer_mq6_DG",
     "noEmojis": "noEmojis_mq6_DG",
@@ -7746,7 +7764,7 @@
     "emojiListRowMediumSize": "emojiListRowMediumSize_mq6_DG",
     "emojiItemSelected": "emojiItemSelected_mq6_DG",
     "emojiItemDragging": "emojiItemDragging_mq6_DG",
-    "emojiItemDropTarget": "emojiItemDropTarget_mq6_DG",
+    "emojiItemCarried": "emojiItemCarried_mq6_DG",
     "showPulse": "showPulse_mq6_DG",
     "emojiItemLarge": "emojiItemLarge_mq6_DG",
     "emojiItemMedium": "emojiItemMedium_mq6_DG",
@@ -8996,12 +9014,14 @@
     "header": "header_pqm5Ls",
     "categoryContent": "categoryContent_pqm5Ls",
     "categoryHeading": "categoryHeading_pqm5Ls",
+    "categoryTitle": "categoryTitle_pqm5Ls",
     "categoryBar": "categoryBar_pqm5Ls",
     "categoryStrip": "categoryStrip_pqm5Ls",
     "categoryScroller": "categoryScroller_pqm5Ls",
     "categoryStripHasMoreAfter": "categoryStripHasMoreAfter_pqm5Ls",
     "categoryStripHasMoreBefore": "categoryStripHasMoreBefore_pqm5Ls",
     "categoryTile": "categoryTile_pqm5Ls",
+    "favoriteCategoryTile": "favoriteCategoryTile_pqm5Ls",
     "categoryLabel": "categoryLabel_pqm5Ls",
     "categoryTileSelected": "categoryTileSelected_pqm5Ls"
   },
@@ -13350,10 +13370,11 @@
     "ellipse": "ellipse_fEbTbe",
     "ellipseIncentivizedAccountLinking": "ellipseIncentivizedAccountLinking_fEbTbe",
     "avatar": "avatar_fEbTbe",
-    "orbAssetContainer": "orbAssetContainer_fEbTbe",
-    "orbAssetBackdropVideo": "orbAssetBackdropVideo_fEbTbe",
+    "headerIconsLarge": "headerIconsLarge_fEbTbe",
     "skeletonPlaceholder": "skeletonPlaceholder_fEbTbe",
     "skeletonGameIcon": "skeletonGameIcon_fEbTbe",
+    "orbAssetContainer": "orbAssetContainer_fEbTbe",
+    "orbAssetBackdropVideo": "orbAssetBackdropVideo_fEbTbe",
     "skeletonAvatar": "skeletonAvatar_fEbTbe",
     "skeletonEllipse": "skeletonEllipse_fEbTbe"
   },
@@ -23932,7 +23953,6 @@
   },
   "926304": {
     "card": "card_fGm_vh",
-    "twoQuestCard": "twoQuestCard_fGm_vh",
     "rewardPanel": "rewardPanel_fGm_vh",
     "rewardBadge": "rewardBadge_fGm_vh",
     "rewardDetails": "rewardDetails_fGm_vh",
@@ -24935,6 +24955,11 @@
     "collapsed": "collapsed__B28cF",
     "copy": "copy__B28cF",
     "copyText": "copyText__B28cF"
+  },
+  "963158": {
+    "container": "container_625YUp",
+    "media": "media_625YUp",
+    "pad": "pad_625YUp"
   },
   "963434": {
     "badge": "badge_4guu7-",
