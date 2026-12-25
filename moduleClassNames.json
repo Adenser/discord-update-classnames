@@ -5716,9 +5716,6 @@
     "errorContainer": "errorContainer_ZWbFoF",
     "error": "error_ZWbFoF"
   },
-  "195679": {
-    "compact": "compact_IT5ZcF"
-  },
   "195702": {
     "progressBarContainer": "progressBarContainer_5nm40Y",
     "progressBarText": "progressBarText_5nm40Y",
@@ -27856,6 +27853,9 @@
     "divider": "divider_gOJLua",
     "dividerWithMargin": "dividerWithMargin_gOJLua",
     "footerLineItemSpacing": "footerLineItemSpacing_gOJLua"
+  },
+  "901708": {
+    "compact": "compact_IT5ZcF"
   },
   "901748": {
     "tags": "tags_EHey4f",
