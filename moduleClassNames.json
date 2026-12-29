@@ -1154,6 +1154,7 @@
     "previewAction": "previewAction_djJpbL",
     "previewName": "previewName_djJpbL",
     "description": "description_djJpbL",
+    "originalCreator": "originalCreator_djJpbL",
     "tags": "tags_djJpbL",
     "content": "content_djJpbL",
     "icon": "icon_djJpbL",
@@ -5903,9 +5904,15 @@
     "promptBox": "promptBox_4qBORC",
     "promptBoxServerHome": "promptBoxServerHome_4qBORC",
     "promptBoxError": "promptBoxError_4qBORC",
+    "promptBoxSubmitting": "promptBoxSubmitting_4qBORC",
+    "input": "input_4qBORC",
+    "submittingRing": "submittingRing_4qBORC",
+    "submittingSheenTrack": "submittingSheenTrack_4qBORC",
+    "submittingGlow": "submittingGlow_4qBORC",
+    "submittingSheen": "submittingSheen_4qBORC",
+    "submittingStatus": "submittingStatus_4qBORC",
     "focusRing": "focusRing_4qBORC",
     "inputArea": "inputArea_4qBORC",
-    "input": "input_4qBORC",
     "placeholder": "placeholder_4qBORC",
     "placeholderText": "placeholderText_4qBORC",
     "toolbar": "toolbar_4qBORC",
@@ -9965,6 +9972,9 @@
   },
   "328115": {
     "root": "root_4lTkMQ"
+  },
+  "328981": {
+    "emptyState": "emptyState_9a_heU"
   },
   "329476": {
     "row": "row_axd_gA",
@@ -16781,7 +16791,9 @@
     "chatPanelHost": "chatPanelHost_ajKoHp",
     "chatPanelHostFloating": "chatPanelHostFloating_ajKoHp",
     "chatPanelHostBelowControlBar": "chatPanelHostBelowControlBar_ajKoHp",
-    "chatPanelHostHidden": "chatPanelHostHidden_ajKoHp"
+    "chatPanelHostHidden": "chatPanelHostHidden_ajKoHp",
+    "launchPreviewEnter": "launchPreviewEnter_ajKoHp",
+    "launchChatEnter": "launchChatEnter_ajKoHp"
   },
   "543080": {
     "pricingSection": "pricingSection_80OD1-",
@@ -18086,14 +18098,16 @@
   "584723": {
     "page": "page_08xPzs",
     "main": "main_08xPzs",
+    "columnSubmitting": "columnSubmitting_08xPzs",
+    "header": "header_08xPzs narrow_08xPzs",
+    "narrow": "narrow_08xPzs",
+    "composer": "composer_08xPzs narrow_08xPzs",
+    "projectSections": "projectSections_08xPzs",
     "scroller": "scroller_08xPzs",
     "content": "content_08xPzs",
     "gradient": "gradient_08xPzs",
     "column": "column_08xPzs",
-    "narrow": "narrow_08xPzs",
-    "projectSections": "projectSections_08xPzs",
     "divider": "divider_08xPzs",
-    "header": "header_08xPzs narrow_08xPzs",
     "workBrandRow": "workBrandRow_08xPzs",
     "workLogo": "workLogo_08xPzs",
     "workBrandMeta": "workBrandMeta_08xPzs",
@@ -18101,7 +18115,6 @@
     "serverName": "serverName_08xPzs",
     "description": "description_08xPzs",
     "projectsFetchState": "projectsFetchState_08xPzs",
-    "composer": "composer_08xPzs narrow_08xPzs",
     "inset": "inset_08xPzs"
   },
   "584960": {
@@ -23773,6 +23786,7 @@
   },
   "767701": {
     "button": "button_N50qxh",
+    "square": "square_N50qxh",
     "spinner": "spinner_N50qxh"
   },
   "768497": {
