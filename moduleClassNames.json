@@ -8112,6 +8112,7 @@
     "iconImage": "iconImage_aJHRQn",
     "body": "body_aJHRQn",
     "title": "title_aJHRQn",
+    "privateIcon": "privateIcon_aJHRQn",
     "caption": "caption_aJHRQn",
     "name": "name_aJHRQn",
     "draftTag": "draftTag_aJHRQn",
@@ -11813,7 +11814,9 @@
     "tabSolid": "tabSolid_l7oXIt",
     "tabButton": "tabButton_l7oXIt",
     "tabIcon": "tabIcon_l7oXIt",
-    "tabLabel": "tabLabel_l7oXIt"
+    "tabLabel": "tabLabel_l7oXIt",
+    "tabsReordering": "tabsReordering_l7oXIt",
+    "tabDragging": "tabDragging_l7oXIt"
   },
   "388636": {
     "container": "container__srsUG",
@@ -22167,17 +22170,18 @@
     "overflowable": "overflowable_7AR6oU"
   },
   "715803": {
-    "window": "window_SX_Cl2",
-    "hovered": "hovered_SX_Cl2",
     "card": "card_SX_Cl2",
-    "guildIcon": "guildIcon_SX_Cl2",
-    "appName": "appName_SX_Cl2",
     "preview": "preview_SX_Cl2",
     "previewButton": "previewButton_SX_Cl2",
     "frameTarget": "frameTarget_SX_Cl2",
-    "overlayBadge": "overlayBadge_SX_Cl2",
+    "overlay": "overlay_SX_Cl2",
     "shown": "shown_SX_Cl2",
-    "closeBadge": "closeBadge_SX_Cl2",
+    "topBar": "topBar_SX_Cl2",
+    "appIdentity": "appIdentity_SX_Cl2",
+    "guildIcon": "guildIcon_SX_Cl2",
+    "appName": "appName_SX_Cl2",
+    "topActions": "topActions_SX_Cl2",
+    "overlayButton": "overlayButton_SX_Cl2",
     "soundBadge": "soundBadge_SX_Cl2",
     "keeper": "keeper_SX_Cl2"
   },
@@ -28355,6 +28359,14 @@
     "welcomeMessageContent": "welcomeMessageContent_V0jlC3",
     "ownerIcon": "ownerIcon_V0jlC3"
   },
+  "914667": {
+    "bar": "bar_Eim06w",
+    "controls": "controls_Eim06w",
+    "pill": "pill_Eim06w",
+    "tintedGlass": "tintedGlass_Eim06w",
+    "transparent": "transparent_Eim06w",
+    "solid": "solid_Eim06w"
+  },
   "915008": {
     "list": "list_QBk4TQ"
   },
@@ -30930,7 +30942,10 @@
     "headerApplicationSeparator": "headerApplicationSeparator_z_gUBg",
     "headerApplicationIcon": "headerApplicationIcon_z_gUBg",
     "headerApplicationName": "headerApplicationName_z_gUBg",
-    "appChannelApplication": "appChannelApplication_z_gUBg",
+    "appChannelIdentity": "appChannelIdentity_z_gUBg",
+    "appChannelTitleIcon": "appChannelTitleIcon_z_gUBg",
+    "appChannelTitleText": "appChannelTitleText_z_gUBg",
+    "appChannelTitleLine": "appChannelTitleLine_z_gUBg",
     "conjuredAppChannelApplication": "conjuredAppChannelApplication_z_gUBg",
     "linkedLobbyEducationTooltip": "linkedLobbyEducationTooltip_z_gUBg",
     "akaPopoverContent": "akaPopoverContent_z_gUBg",
