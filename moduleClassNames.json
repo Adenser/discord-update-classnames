@@ -20540,6 +20540,12 @@
     "compactAppName": "compactAppName_LlTAVD",
     "compactExpired": "compactExpired_LlTAVD"
   },
+  "657178": {
+    "pill": "pill_MhbYGY",
+    "name": "name_MhbYGY",
+    "caretRight": "caretRight_MhbYGY",
+    "caretBottom": "caretBottom_MhbYGY"
+  },
   "657985": {
     "activatePage": "activatePage_RST85l",
     "content": "content_RST85l",
@@ -27009,7 +27015,7 @@
   },
   "871643": {
     "card": "card_gFJn6I",
-    "header": "header_gFJn6I",
+    "topRow": "topRow_gFJn6I",
     "heading": "heading_gFJn6I",
     "title": "title_gFJn6I",
     "steps": "steps_gFJn6I",
